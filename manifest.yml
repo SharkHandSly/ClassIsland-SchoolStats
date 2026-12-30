@@ -5,4 +5,4 @@ description: 统计学期内在校天数与时长，自动排除周末和法定�
 entranceAssembly: "ClassIsland.SchoolStats.dll"
 url: https://github.com/SharkHandSly/ClassIsland-SchoolStats
 author: SharkHandSly
-version: 0.1.0.0
+version: 0.1.0.1
